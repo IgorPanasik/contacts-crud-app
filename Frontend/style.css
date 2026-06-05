@@ -1,0 +1,38 @@
+.modal {
+	transition: opacity 0.4s ease !important;
+}
+
+.modal.fade .modal-dialog {
+	transition: transform 0.4s ease-out !important;
+	transform: translate(0, -50px);
+}
+
+.modal.show .modal-dialog {
+	transform: none;
+}
+
+.toast-container-top-right {
+	position: fixed;
+	top: 1rem;
+	right: 1rem;
+	z-index: 1060;
+	overflow: hidden;
+}
+
+.toast {
+	transition:
+		transform 0.3s cubic-bezier(0.25, 1, 0.5, 1),
+		opacity 0.3s ease;
+	transform: translateX(100%);
+	opacity: 0;
+}
+
+.toast.slide-in {
+	transform: translateX(0);
+	opacity: 1;
+}
+
+.toast.slide-out {
+	transform: translateX(100%);
+	opacity: 0;
+}
